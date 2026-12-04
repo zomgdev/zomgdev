@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @zomgdev
-- 👀 I’m interested in c++/c/java/webdev/gamedev and lot of others developement 
+- 👀 I’m interested in c/golang/java/webdev/gamedev and lot of others developement 
 - 🌱 I’m currently learning C++/Java
-- 💞️ I’m looking for developers who interesting to work on c/c++/java/web programming, depending on situation
+- 💞️ I’m looking for developers who interesting to work on c/golang/java/web programming, depending on situation
 - 📫 Sometimes i broadcast on Twitch at https://twitch.tv/zomgdev
 
 <!---

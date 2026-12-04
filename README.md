@@ -1,7 +1,7 @@
 - 👋 Hi! My name is Mihail AKA @zomgdev
 - 👀 I’m interested in c/golang/java/webdev/gamedev/FPGA and lot of others developement 
-- 🌱 I’m currently working on personal projects and working as BigData Hadoop engineer.
-- 💞️ I’m looking for developers who share my interests in c/golang/java/web programming, BigData, distributed computing, FPGA developement etc...
+- 🌱 I’m currently working as BigData Hadoop engineer. All other time i spent on personal projects.
+- 💞️ Glad to meet developers who share my interests in c/golang/java/web programming, BigData, distributed computing, FPGA developement etc...
 - 📫 Sometimes i broadcast on Twitch at https://twitch.tv/zomgdev
 
 <!---
